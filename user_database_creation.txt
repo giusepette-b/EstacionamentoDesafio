@@ -1,0 +1,3 @@
+    CREATE USER 'bruno'@'localhost' IDENTIFIED BY 'Bno419371';
+    GRANT ALL PRIVILEGES ON *.* TO 'bruno'@'localhost' WITH GRANT OPTION;
+    FLUSH PRIVILEGES;
